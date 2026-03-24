@@ -1,5 +1,5 @@
-# 🚀 Mavs.ai Secure PDF Extractor by Sakshi Khalate
-Node.js/Express API: Extracts PDF text (e.g., your JD!) & redacts sensitive data for GenAI/LLM safety. Built in 1-2 hours for Trainee Product Engineer pool drive.
+# 🚀Secure PDF Extractor by Sakshi Khalate
+Node.js/Express API: Extracts PDF text (e.g., your JD!) & redacts sensitive data for GenAI/LLM safety.
 
 ## Why?
 - Ties to JD Stack: Node/Express for APIs, security basics for AI/ML interest.
